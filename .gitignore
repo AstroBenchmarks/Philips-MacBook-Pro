@@ -1,0 +1,9 @@
+.DS_Store
+__pycache__/
+idealmhd/IdealMHD/
+idealmhd/orszag-tang/orszag_tang
+*.bin
+
+# results are submitted to astro-benchmarks, not stored here
+adirondax/orszag-tang/0.0.5/
+idealmhd/orszag-tang/894591c/
